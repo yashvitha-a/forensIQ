@@ -36,7 +36,7 @@ All analysis is performed using native Web APIs, making ForensIQ portable, priva
 To run ForensIQ, simply open the HTML file in any modern browser:
 
 ```
-Double-click → forensiq_platform (2).html
+Double-click → forensiq_platform.html
 ```
 
 Or serve it locally:
@@ -70,10 +70,7 @@ python -m http.server 8000
 ```
 cc&cf_project/
 │
-├── forensiq_platform (2).html   # Main platform — open this in your browser
-│
-├── ForensIQ_TDR.md              # Technical Design Reference document
-├── ForensIQ_TDR.md.pdf          # PDF version of the TDR
+├── forensiq_platform.html   # Main platform — open this in your browser
 │
 ├── generate_evidence.py         # Python script to create test evidence files
 ├── image_forensics.py           # Python image forensics module (ELA, EXIF, LSB)
@@ -285,36 +282,9 @@ Then upload these files into the browser platform to see all forensic features i
 
 ---
 
-## 📤 Upload to GitHub
-
-1. **Create a new repository** at [github.com/new](https://github.com/new)
-   - Repository name: `forensiq-platform` (or your choice)
-   - Set to **Public** or **Private**
-   - ✅ Add a README is NOT needed (we already have one)
-
-2. **Initialize and push from your project folder:**
-   ```bash
-   cd "c:\Users\adich\Desktop\projects_new\cc&cf\cc&cf_project"
-   git init
-   git add .
-   git commit -m "Initial commit: ForensIQ Digital Forensics Platform"
-   git branch -M main
-   git remote add origin https://github.com/YOUR_USERNAME/forensiq-platform.git
-   git push -u origin main
-   ```
-
-3. **Enable GitHub Pages** (to host the HTML platform online):
-   - Go to **Settings → Pages**
-   - Source: `main` branch, `/ (root)` folder
-   - Your platform will be live at `https://YOUR_USERNAME.github.io/forensiq-platform/`
-
-> **Note:** GitHub Pages will serve the HTML file as a live website — anyone with the link can use ForensIQ directly from their browser.
-
----
-
 ## 👩‍💻 Authors
 
-**Yashwitha & Sneha**  
+**Yashwitha**  
 *A Project on Cyber Crime & Cyber Forensics*
 
 ---
